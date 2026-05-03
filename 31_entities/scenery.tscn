@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bn23gl1qmqi05"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_doqgm"]
+albedo_color = Color(0.43529412, 0.44705883, 1, 1)
+
+[node name="Scenery" type="Node3D" unique_id=2066288537]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=1144329701]
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="CSGCombiner3D" unique_id=658536232]
+material = SubResource("StandardMaterial3D_doqgm")
+
+[node name="CSGSphere3D2" type="CSGSphere3D" parent="CSGCombiner3D" unique_id=1606137411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6623533, 0)
